@@ -78,42 +78,6 @@ export function makeSpineTexture(img) {
   return canvasTex(c);
 }
 
-export function makeInsideTexture() {
-  const S = 768;
-  const c = cv(S, S);
-  const x = c.getContext('2d');
-  x.fillStyle = '#120d08';
-  x.fillRect(0, 0, S, S);
-  x.strokeStyle = 'rgba(201,164,92,.55)';
-  x.lineWidth = 3;
-  x.strokeRect(40, 40, S - 80, S - 80);
-  x.strokeRect(54, 54, S - 108, S - 108);
-  x.fillStyle = '#ecd9ab';
-  x.textAlign = 'center';
-  x.font = 'italic 600 78px "Cormorant Garamond", Georgia, serif';
-  x.fillText('Merry Christmas', S / 2, S / 2 - 10);
-  x.fillStyle = '#bfae85';
-  x.font = '500 30px Jost, sans-serif';
-  x.fillText('from the J Street Apartment Gang', S / 2, S / 2 + 50);
-  x.fillStyle = '#1f6a40';
-  for (const s of [-1, 1]) {
-    x.save();
-    x.translate(S / 2, S / 2 + 150);
-    x.rotate(s * 0.5);
-    x.beginPath();
-    x.ellipse(s * 34, 0, 36, 16, 0, 0, TAU);
-    x.fill();
-    x.restore();
-  }
-  x.fillStyle = '#b3262f';
-  for (const [dx, dy] of [[-6, 4], [8, 8], [0, -6]]) {
-    x.beginPath();
-    x.arc(S / 2 + dx, S / 2 + 150 + dy, 9, 0, TAU);
-    x.fill();
-  }
-  return canvasTex(c);
-}
-
 export function makeDiscLabel(discImg) {
   // Texture spans the whole 120 mm disc. Kunaki's art is a 118 mm square; their software masks it to the disc and hub.
   // Print area assumed: 118 mm outer, 23 mm inner (industry standard for replicated discs; Kunaki does not publish the hub mask).
@@ -287,10 +251,10 @@ export function buildCase(coverTex, backTex, spineImg, spineLeftImg, insertTex) 
   const { trayW, trayH, spine } = KUNAKI;
   const panelW = trayW - 2 * spine;               // 137.52
   const cardZ = -ht + wall + 0.05;                // lies on the clear back plate
-  const card = mesh(new THREE.PlaneGeometry(mm(panelW), mm(trayH)), printed(backTex, 0.55, 0.9), 0, 0, mm(cardZ));
+  const card = mesh(new THREE.PlaneGeometry(mm(panelW), mm(trayH)), printed(backTex, 0.38, 0.9), 0, 0, mm(cardZ));
   card.rotation.y = Math.PI;                      // printed face looks out the back
   root.add(card);
-  const spineMat = (img) => { const t = new THREE.CanvasTexture(img); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return printed(t, 0.55, 0.9); };
+  const spineMat = (img) => { const t = new THREE.CanvasTexture(img); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return printed(t, 0.38, 0.9); };
   const sZ = cardZ + spine / 2;
   const sR = mesh(new THREE.PlaneGeometry(mm(spine), mm(trayH)), spineMat(spineImg), mm(-panelW / 2), 0, mm(sZ));
   sR.rotation.y = -Math.PI / 2;                   // hinge edge, faces -x
@@ -395,8 +359,8 @@ export function buildCase(coverTex, backTex, spineImg, spineLeftImg, insertTex) 
   }
   // front cover insert 120.50 x 119.50 mm (+ its inside panel)
   const bookZ = ht - wall - 0.05;
-  lid.add(mesh(new THREE.PlaneGeometry(mm(coverW), mm(coverH)), printed(coverTex, 0.5, 0.8), mm(L(bookX)), 0, mm(Lz(bookZ))));
-  const inside = mesh(new THREE.PlaneGeometry(mm(coverW), mm(coverH)), printed(insertTex || makeInsideTexture(), 0.4, 0.9), mm(L(bookX)), 0, mm(Lz(bookZ - 0.2)));
+  lid.add(mesh(new THREE.PlaneGeometry(mm(coverW), mm(coverH)), printed(coverTex, 0.33, 0.8), mm(L(bookX)), 0, mm(Lz(bookZ))));
+  const inside = mesh(new THREE.PlaneGeometry(mm(coverW), mm(coverH)), printed(insertTex, 0.33, 0.9), mm(L(bookX)), 0, mm(Lz(bookZ - 0.2)));
   inside.rotation.y = Math.PI;
   lid.add(inside);
   root.add(lid);

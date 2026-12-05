@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T19:09:21+00:00",
+  "title": "Design System: A Christmas in J Street",
+  "extensions": {
+    "colorMeta": {
+      "night": {
+        "role": "neutral",
+        "displayName": "Winter Night",
+        "canonical": "#0e0a07",
+        "tonalRamp": [
+          "oklch(15% 0.010 61.6)",
+          "oklch(26% 0.010 61.6)",
+          "oklch(37% 0.010 61.6)",
+          "oklch(48% 0.010 61.6)",
+          "oklch(60% 0.010 61.6)",
+          "oklch(72% 0.010 61.6)",
+          "oklch(84% 0.010 61.6)",
+          "oklch(95% 0.010 61.6)"
+        ]
+      },
+      "umber": {
+        "role": "neutral",
+        "displayName": "Umber",
+        "canonical": "#1d130b",
+        "tonalRamp": [
+          "oklch(15% 0.022 59.7)",
+          "oklch(26% 0.022 59.7)",
+          "oklch(37% 0.022 59.7)",
+          "oklch(48% 0.022 59.7)",
+          "oklch(60% 0.022 59.7)",
+          "oklch(72% 0.022 59.7)",
+          "oklch(84% 0.022 59.7)",
+          "oklch(95% 0.022 59.7)"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised Umber",
+        "canonical": "#24170d",
+        "tonalRamp": [
+          "oklch(15% 0.028 58.2)",
+          "oklch(26% 0.028 58.2)",
+          "oklch(37% 0.028 58.2)",
+          "oklch(48% 0.028 58.2)",
+          "oklch(60% 0.028 58.2)",
+          "oklch(72% 0.028 58.2)",
+          "oklch(84% 0.028 58.2)",
+          "oklch(95% 0.028 58.2)"
+        ]
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "Lettering Cream-Gold",
+        "canonical": "#fbe7b4",
+        "tonalRamp": [
+          "oklch(15% 0.069 89.1)",
+          "oklch(26% 0.069 89.1)",
+          "oklch(37% 0.069 89.1)",
+          "oklch(48% 0.069 89.1)",
+          "oklch(60% 0.069 89.1)",
+          "oklch(72% 0.069 89.1)",
+          "oklch(84% 0.069 89.1)",
+          "oklch(95% 0.069 89.1)"
+        ]
+      },
+      "gold-light": {
+        "role": "primary",
+        "displayName": "Highlight Cream",
+        "canonical": "#ffeec2",
+        "tonalRamp": [
+          "oklch(15% 0.060 89.4)",
+          "oklch(26% 0.060 89.4)",
+          "oklch(37% 0.060 89.4)",
+          "oklch(48% 0.060 89.4)",
+          "oklch(60% 0.060 89.4)",
+          "oklch(72% 0.060 89.4)",
+          "oklch(84% 0.060 89.4)",
+          "oklch(95% 0.060 89.4)"
+        ]
+      },
+      "gold-deep": {
+        "role": "primary",
+        "displayName": "Brass Gold",
+        "canonical": "#e9c677",
+        "tonalRamp": [
+          "oklch(15% 0.106 86.3)",
+          "oklch(26% 0.106 86.3)",
+          "oklch(37% 0.106 86.3)",
+          "oklch(48% 0.106 86.3)",
+          "oklch(60% 0.106 86.3)",
+          "oklch(72% 0.106 86.3)",
+          "oklch(84% 0.106 86.3)",
+          "oklch(95% 0.106 86.3)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Candle Text",
+        "canonical": "#f6e7c2",
+        "tonalRamp": [
+          "oklch(15% 0.051 88.6)",
+          "oklch(26% 0.051 88.6)",
+          "oklch(37% 0.051 88.6)",
+          "oklch(48% 0.051 88.6)",
+          "oklch(60% 0.051 88.6)",
+          "oklch(72% 0.051 88.6)",
+          "oklch(84% 0.051 88.6)",
+          "oklch(95% 0.051 88.6)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Faded Candle",
+        "canonical": "#cdb583",
+        "tonalRamp": [
+          "oklch(15% 0.072 85.1)",
+          "oklch(26% 0.072 85.1)",
+          "oklch(37% 0.072 85.1)",
+          "oklch(48% 0.072 85.1)",
+          "oklch(60% 0.072 85.1)",
+          "oklch(72% 0.072 85.1)",
+          "oklch(84% 0.072 85.1)",
+          "oklch(95% 0.072 85.1)"
+        ]
+      },
+      "cranberry": {
+        "role": "secondary",
+        "displayName": "Cranberry",
+        "canonical": "#8d121d",
+        "tonalRamp": [
+          "oklch(15% 0.155 23.9)",
+          "oklch(26% 0.155 23.9)",
+          "oklch(37% 0.155 23.9)",
+          "oklch(48% 0.155 23.9)",
+          "oklch(60% 0.155 23.9)",
+          "oklch(72% 0.155 23.9)",
+          "oklch(84% 0.155 23.9)",
+          "oklch(95% 0.155 23.9)"
+        ]
+      },
+      "cranberry-hi": {
+        "role": "secondary",
+        "displayName": "Lit Cranberry",
+        "canonical": "#b5202c",
+        "tonalRamp": [
+          "oklch(15% 0.183 23.5)",
+          "oklch(26% 0.183 23.5)",
+          "oklch(37% 0.183 23.5)",
+          "oklch(48% 0.183 23.5)",
+          "oklch(60% 0.183 23.5)",
+          "oklch(72% 0.183 23.5)",
+          "oklch(84% 0.183 23.5)",
+          "oklch(95% 0.183 23.5)"
+        ]
+      },
+      "cranberry-deep": {
+        "role": "secondary",
+        "displayName": "Shadowed Cranberry",
+        "canonical": "#5c0e16",
+        "tonalRamp": [
+          "oklch(15% 0.109 21.5)",
+          "oklch(26% 0.109 21.5)",
+          "oklch(37% 0.109 21.5)",
+          "oklch(48% 0.109 21.5)",
+          "oklch(60% 0.109 21.5)",
+          "oklch(72% 0.109 21.5)",
+          "oklch(84% 0.109 21.5)",
+          "oklch(95% 0.109 21.5)"
+        ]
+      },
+      "on-cranberry": {
+        "role": "neutral",
+        "displayName": "Warm White",
+        "canonical": "#fff2d6",
+        "tonalRamp": [
+          "oklch(15% 0.039 86.1)",
+          "oklch(26% 0.039 86.1)",
+          "oklch(37% 0.039 86.1)",
+          "oklch(48% 0.039 86.1)",
+          "oklch(60% 0.039 86.1)",
+          "oklch(72% 0.039 86.1)",
+          "oklch(84% 0.039 86.1)",
+          "oklch(95% 0.039 86.1)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Dark Ink",
+        "canonical": "#241508",
+        "tonalRamp": [
+          "oklch(15% 0.033 60.7)",
+          "oklch(26% 0.033 60.7)",
+          "oklch(37% 0.033 60.7)",
+          "oklch(48% 0.033 60.7)",
+          "oklch(60% 0.033 60.7)",
+          "oklch(72% 0.033 60.7)",
+          "oklch(84% 0.033 60.7)",
+          "oklch(95% 0.033 60.7)"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Rosy Alert",
+        "canonical": "#ffb4a8",
+        "tonalRamp": [
+          "oklch(15% 0.090 29.2)",
+          "oklch(26% 0.090 29.2)",
+          "oklch(37% 0.090 29.2)",
+          "oklch(48% 0.090 29.2)",
+          "oklch(60% 0.090 29.2)",
+          "oklch(72% 0.090 29.2)",
+          "oklch(84% 0.090 29.2)",
+          "oklch(95% 0.090 29.2)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Faint Rule",
+        "canonical": "rgba(246, 231, 194, .13)",
+        "tonalRamp": [
+          "oklch(15% 0.051 88.6)",
+          "oklch(26% 0.051 88.6)",
+          "oklch(37% 0.051 88.6)",
+          "oklch(48% 0.051 88.6)",
+          "oklch(60% 0.051 88.6)",
+          "oklch(72% 0.051 88.6)",
+          "oklch(84% 0.051 88.6)",
+          "oklch(95% 0.051 88.6)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Title first line."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Title second line, italic."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Song playing, italic."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Large pills."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Hints, terms, times."
+      }
+    },
+    "shadows": [
+      {
+        "name": "gold-glow",
+        "value": "inset 0 1px #fff, 0 10px 30px rgba(255, 191, 77, .26)",
+        "purpose": "Gold pill."
+      },
+      {
+        "name": "cranberry-seat",
+        "value": "inset 0 1px rgba(255,255,255,.2), 0 10px 22px rgba(0,0,0,.5)",
+        "purpose": "Cranberry pill."
+      },
+      {
+        "name": "floating-bar",
+        "value": "0 16px 40px rgba(0,0,0,.65)",
+        "purpose": "Follow-along bar."
+      },
+      {
+        "name": "cover-drop",
+        "value": "0 26px 50px rgba(0,0,0,.7)",
+        "purpose": "Poster cover."
+      },
+      {
+        "name": "title-halo",
+        "value": "0 2px 14px #000, 0 0 5px rgba(0,0,0,.9), 0 0 34px rgba(0,0,0,.8)",
+        "purpose": "Text shadow on the title."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-long",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Presses, bar entry, scene fade-in."
+      },
+      {
+        "name": "object-ease",
+        "value": "ease-in-out cubic",
+        "purpose": "3D object moves."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "prints-three-up",
+        "value": "600px"
+      },
+      {
+        "name": "wide",
+        "value": "900px"
+      },
+      {
+        "name": "short-portrait",
+        "value": "max-height 640px"
+      },
+      {
+        "name": "phone-landscape",
+        "value": "landscape, max-height 500px, max-width 1000px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Gold Pill",
+      "kind": "button",
+      "refersTo": "button-gold",
+      "description": "Main action under the object.",
+      "html": "<button class=\"ds-gold\">Open the case</button>",
+      "css": ".ds-gold{font-family:'EB Garamond',Garamond,Georgia,serif;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;border:0;border-radius:99px;font-size:22px;font-weight:600;cursor:pointer;transition:transform .35s cubic-bezier(.16,1,.3,1),filter .2s;background:linear-gradient(#ffeec2,#e9c677);color:#241508;box-shadow:inset 0 1px #fff,0 10px 30px rgba(255,191,77,.26);} .ds-gold:hover{filter:brightness(1.07);transform:translateY(-1px)} .ds-gold:active{transform:scale(.97)} .ds-gold:focus-visible{outline:2px solid #fbe7b4;outline-offset:3px}"
+    },
+    {
+      "name": "Cranberry Pill",
+      "kind": "button",
+      "refersTo": "button-cranberry",
+      "description": "Starts the music.",
+      "html": "<button class=\"ds-red\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M7 4.5v15l13-7.5z\"/></svg>Play the album</button>",
+      "css": ".ds-red{font-family:'EB Garamond',Garamond,Georgia,serif;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;border:0;border-radius:99px;font-size:22px;font-weight:600;cursor:pointer;transition:transform .35s cubic-bezier(.16,1,.3,1),filter .2s;background:linear-gradient(#b5202c,#8d121d);color:#fff2d6;box-shadow:inset 0 1px rgba(255,255,255,.2),0 10px 22px rgba(0,0,0,.5);} .ds-red:hover{filter:brightness(1.07);transform:translateY(-1px)} .ds-red:active{transform:scale(.97)} .ds-red:focus-visible{outline:2px solid #fbe7b4;outline-offset:3px}"
+    },
+    {
+      "name": "Outline Pill",
+      "kind": "button",
+      "refersTo": "pill-outline",
+      "description": "Streaming links and share.",
+      "html": "<button class=\"ds-pill\">Send it to a friend</button>",
+      "css": ".ds-pill{font-family:'EB Garamond',Garamond,Georgia,serif;min-height:52px;padding:0 22px;border-radius:99px;border:1px solid rgba(233,198,119,.55);background:#0e0a07;color:#f6e7c2;font-size:19px;cursor:pointer;transition:background .25s,border-color .25s} .ds-pill:hover{background:#2a2114;border-color:#e9c677} .ds-pill:focus-visible{outline:2px solid #fbe7b4;outline-offset:3px}"
+    },
+    {
+      "name": "Text Button",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Secondary step.",
+      "html": "<button class=\"ds-text\">Eject the CD</button>",
+      "css": ".ds-text{font-family:'EB Garamond',Garamond,Georgia,serif;font-style:italic;font-size:18px;min-height:44px;padding:0 18px;border:0;background:#0e0a07;color:#f6e7c2;text-decoration:underline;text-decoration-color:rgba(246,231,194,.4);text-underline-offset:5px;cursor:pointer} .ds-text:hover{text-decoration-color:#fbe7b4} .ds-text:focus-visible{outline:2px solid #fbe7b4;outline-offset:3px}"
+    },
+    {
+      "name": "Play Circle",
+      "kind": "button",
+      "refersTo": "transport-main",
+      "description": "Play and pause.",
+      "html": "<button class=\"ds-main\" aria-label=\"Pause\"><svg viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M6 4h4v16H6zM14 4h4v16h-4z\"/></svg></button>",
+      "css": ".ds-main{display:grid;place-items:center;width:70px;height:70px;border:0;border-radius:50%;background:linear-gradient(#ffeec2,#e9c677);color:#241508;box-shadow:inset 0 1px #fff,0 8px 28px rgba(255,191,77,.3);cursor:pointer;transition:transform .3s cubic-bezier(.16,1,.3,1)} .ds-main:active{transform:scale(.9)} .ds-main:focus-visible{outline:2px solid #fbe7b4;outline-offset:3px}"
+    },
+    {
+      "name": "Seek Slider",
+      "kind": "input",
+      "refersTo": "transport-main",
+      "description": "Brass-filled track with a cream thumb.",
+      "html": "<input class=\"ds-seek\" type=\"range\" value=\"20\" aria-label=\"Seek\">",
+      "css": ".ds-seek{-webkit-appearance:none;appearance:none;width:260px;height:32px;background:transparent;cursor:pointer} .ds-seek::-webkit-slider-runnable-track{height:5px;border-radius:5px;background:linear-gradient(90deg,#e9c677 20%,rgba(246,231,194,.18) 20%)} .ds-seek::-webkit-slider-thumb{-webkit-appearance:none;width:17px;height:17px;margin-top:-6px;border-radius:50%;background:#fbe7b4;box-shadow:0 2px 8px rgba(0,0,0,.6)} .ds-seek:focus-visible{outline:2px solid #fbe7b4;outline-offset:3px}"
+    },
+    {
+      "name": "Song Row, Current",
+      "kind": "custom",
+      "refersTo": "track-row-current",
+      "description": "The song that is on.",
+      "html": "<button class=\"ds-row\"><span class=\"ds-eq\"><i></i><i></i><i></i></span><span class=\"ds-name\">Making A List</span><span>1:25</span></button>",
+      "css": ".ds-row{font-family:'EB Garamond',Garamond,Georgia,serif;display:flex;align-items:center;gap:12px;width:320px;min-height:60px;padding:8px 12px;border:0;border-radius:14px;background:linear-gradient(100deg,#8d121d,#5c0e16);color:#fff3d4;font-size:19px;text-align:left} .ds-name{flex:1} .ds-eq{display:flex;align-items:flex-end;gap:3px;width:22px;height:16px;justify-content:center} .ds-eq i{width:3px;height:100%;border-radius:2px;background:#fbe7b4;transform-origin:bottom;animation:ds-eq .9s ease-in-out infinite alternate} .ds-eq i:nth-child(2){animation-delay:-.55s} .ds-eq i:nth-child(3){animation-delay:-.25s} @keyframes ds-eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}} .ds-row:focus-visible{outline:2px solid #fbe7b4;outline-offset:3px}"
+    },
+    {
+      "name": "Follow-along Bar",
+      "kind": "nav",
+      "refersTo": "follow-bar",
+      "description": "Returns to the player while scrolling.",
+      "html": "<div class=\"ds-mini\"><span class=\"ds-t\">Making A List</span><button class=\"ds-c\" aria-label=\"Play\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M7 4.5v15l13-7.5z\"/></svg></button><i></i></div>",
+      "css": ".ds-mini{font-family:'EB Garamond',Garamond,Georgia,serif;position:relative;display:flex;align-items:center;gap:12px;width:320px;padding:8px 8px 10px 16px;border-radius:18px;overflow:hidden;background:#24170d;border:1px solid rgba(233,198,119,.28);box-shadow:0 16px 40px rgba(0,0,0,.65)} .ds-t{flex:1;font-style:italic;font-size:19px;color:#fbe7b4} .ds-c{display:grid;place-items:center;width:46px;height:46px;border:0;border-radius:50%;background:transparent;color:#f6e7c2;cursor:pointer} .ds-c:hover{background:rgba(246,231,194,.1)} .ds-mini i{position:absolute;left:14px;right:55%;bottom:3px;height:2px;background:#e9c677} .ds-c:focus-visible{outline:2px solid #fbe7b4;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Cover's Own Night",
+    "overview": "The site is the street on the album cover, after dark. A near-black warm brown ground carries a defocused photograph of the lit trees, snow falls over everything, lettering is cream-gold, and cranberry marks the music. The physical object (jewel case, disc, deck) sits in a pool of warm light and leads; the interface is quiet type and round pills around it.\n\nIt is built for a phone first. One centred column, large soft targets, and a first screen that holds title, object and the two main actions together. Wide screens and a phone on its side move the words to the left and give the object the rest.\n\nThe earlier cream-paper look and the green street-sign look are both retired. The world refuses the flat link-in-bio music page.",
+    "keyCharacteristics": [
+      "Warm near-black ground, cream-gold type, cranberry for music",
+      "One script for lettering, one old-style serif for everything else",
+      "Real photographs: the lit trees behind, the night's prints below",
+      "Light as depth: glows, soft shadows, a floor pool under the object",
+      "Pills and circles for controls",
+      "Falling snow over the whole page"
+    ],
+    "rules": [
+      {
+        "name": "The Gold Leads, Cranberry Plays Rule",
+        "body": "A gold fill is the main action in view (open the case, play or pause, order the CD). A cranberry fill means the music itself (play the album, the song that is on). Everything else is outlined or bare.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Dark Rule",
+        "body": "Dark surfaces are brown-black (night, raised), and rules and washes are tints of the cream, not grey.",
+        "section": "colors"
+      },
+      {
+        "name": "The Script Is Lettering Rule",
+        "body": "Great Vibes is for the title, section headings and the sign-off, set large (about 46px and up). Controls, song names and running text are EB Garamond.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Labels and buttons are written as phrases (\"Open the case\", \"All six songs\"). Emphasis comes from italic, not capitals or tracking.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed On The Object Rule",
+        "body": "Overpass appears only as canvas-drawn lettering on the 3D deck (display screen and printed legends). It is part of the device, not a page face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lettering Stays Readable Rule",
+        "body": "Text over the photograph gets a dark halo or a darkened patch behind it. The lights never compete with words or controls.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the ground warm near-black (night) with cream-gold lettering.",
+      "Do keep the object unframed and central, with light pooled under it.",
+      "Do use gold for the main action and cranberry for the music.",
+      "Do keep controls round and at least 44px in the default layout.",
+      "Do darken or halo anything that sits over the lights.",
+      "Do crop and resize the photographs only; never retouch them."
+    ],
+    "donts": [
+      "Don't bring back the cream-paper or green street-sign looks.",
+      "Don't set controls, song names or paragraphs in the script.",
+      "Don't use Overpass in page UI; it belongs to the deck's printed face.",
+      "Don't box the stage or add decorative shapes that look like controls.",
+      "Don't place busy detail behind words or buttons."
+    ]
+  }
+}

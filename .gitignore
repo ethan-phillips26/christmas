@@ -3,3 +3,8 @@ dist/
 backup/
 .claude/settings.local.json
 .DS_Store
+
+# local design-tool working files
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
